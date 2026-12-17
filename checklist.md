@@ -1,0 +1,21 @@
+# checklist
+
+- [x] git init, origin 연결, 날짜 브랜치
+- [x] Cargo.toml, 기능 플래그, tauri.conf.json, 아이콘
+- [x] config.rs + config.example.toml
+- [x] chat_api.rs (스트림 파싱 테스트)
+- [x] wake.rs (자모 비교 테스트)
+- [x] audio.rs, recorder.rs (말끝 판단 테스트)
+- [x] stt.rs (환각 거르기 테스트)
+- [x] speech.rs
+- [x] pipeline.rs
+- [x] main.rs + ui/
+- [x] cargo test(20개) / cargo build 통과
+- [x] `--features wake` cargo check
+- [x] 시험 서버로 창에서 질문 → 스트림 → 표 표시 확인
+- [x] README
+- [x] 커밋
+- [ ] `--features voice,cuda` 빌드 (LLVM·cmake·CUDA·libvosk 설치 후)
+- [ ] 실제 chat.ai 서버와 챗봇 키로 시험
+- [ ] 아이템 이름 눌러 상세 조회
+- [ ] "아니, 새 대화로" 음성 명령

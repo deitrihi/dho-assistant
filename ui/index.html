@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- 5단계 앱 창 — 대화 고르기, 답 표시, 입력칸 -->
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>chat.ai 음성 비서</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <span id="voice-state" class="badge">음성 꺼짐</span>
+    <select id="target" title="질문을 보낼 대화">
+      <option value="auto">자동으로 고르기</option>
+      <option value="new">새 대화</option>
+    </select>
+    <label><input type="checkbox" id="on-top" /> 늘 위에</label>
+  </header>
+  <div id="notice" hidden></div>
+  <main id="log"></main>
+  <form id="ask-form">
+    <input id="question" autocomplete="off" placeholder="물어볼 말을 쓰세요" maxlength="1000" />
+    <button type="submit">묻기</button>
+  </form>
+  <script src="markdown.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

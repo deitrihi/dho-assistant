@@ -1,0 +1,35 @@
+[package]
+name = "dho-assistant"
+version = "0.1.0"
+edition = "2021"
+description = "대항해시대 chat.ai 전용 PC 음성 비서"
+publish = false
+
+[features]
+default = []
+# 호출 문구 감지(vosk). libvosk.lib/dll이 필요하다.
+wake = ["dep:vosk"]
+# 질문 인식(whisper-rs). cmake와 LLVM(libclang)이 필요하다.
+stt = ["dep:whisper-rs"]
+# whisper를 CUDA로 돌린다. CUDA Toolkit이 필요하다.
+cuda = ["stt", "whisper-rs/cuda"]
+# 호출 → 녹음 → 인식 음성 루프 전체
+voice = ["wake", "stt"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+anyhow = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+futures-util = "0.3"
+uuid = { version = "1", features = ["v4"] }
+cpal = "0.15"
+tts = "0.26"
+vosk = { version = "0.3", optional = true }
+whisper-rs = { version = "0.16", optional = true }

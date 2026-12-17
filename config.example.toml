@@ -1,0 +1,28 @@
+# dho-assistant 설정 예시. config.toml로 복사해서 쓴다(config.toml은 git에 올리지 않는다).
+# 다른 위치의 파일을 쓰려면 DHO_ASSISTANT_CONFIG 환경 변수에 경로를 넣는다.
+
+[server]
+# chat.ai 서버 주소. 뒤에 /chat/api/... 가 붙는다.
+base_url = "https://chat.example.com"
+# 웹앱 설정 > 사이트 관리 > API 키에서 쓰임새 "챗봇"으로 발급한 키
+api_key = "여기에-키"
+timeout_secs = 90
+
+[wake]
+phrase = "컴퓨터야"
+vosk_model = "models/vosk-model-small-ko-0.22"
+threshold = 0.75
+
+[recorder]
+silence_ms = 1000
+start_timeout_ms = 5000
+max_ms = 15000
+speech_ratio = 3.0
+
+[stt]
+whisper_model = "models/ggml-large-v3-turbo.bin"
+language = "ko"
+use_gpu = true
+
+[speech]
+enabled = true
