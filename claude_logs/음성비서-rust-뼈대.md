@@ -24,3 +24,5 @@
 ## 추가
 - origin에 2026-12-17 브랜치 push. 저장소에 main이 없어 GitHub 기본 브랜치가 2026-12-17이 됨
 
+- 사용자가 GitHub에서 main을 만들어 기본 브랜치로 지정. 2026-12-17을 main에 fast-forward 병합
+
