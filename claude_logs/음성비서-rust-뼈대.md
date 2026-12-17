@@ -20,3 +20,7 @@
 - `--features voice,cuda` 빌드 미확인(whisper·pipeline 코드 컴파일 미확인)
 - 실제 chat.ai 서버·챗봇 키로 시험 안 함
 - origin에 push 안 함(요청은 연결까지)
+
+## 추가
+- origin에 2026-12-17 브랜치 push. 저장소에 main이 없어 GitHub 기본 브랜치가 2026-12-17이 됨
+
