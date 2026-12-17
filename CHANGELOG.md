@@ -1,6 +1,6 @@
-# CHANGELOG
+﻿# CHANGELOG
 
-## [미커밋]
+## 2026-12-17 | fb3f5f4
 
 - 저장소 — git 초기화, origin(deitrihi/dho-assistant) 연결
 - Cargo.toml, build.rs, tauri.conf.json, capabilities/, icons/ — Tauri 2 앱 뼈대, 기능 플래그(wake/stt/cuda/voice)
